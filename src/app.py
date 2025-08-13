@@ -6,7 +6,7 @@ BUCKET_NAME = "exception-log-bucket"
 
 def lambda_handler(event, context):
     try:
-        body = event.get('headers')
+        body = event.get('body')
         if body is None:
             raise ValueError("Request body is required")
 

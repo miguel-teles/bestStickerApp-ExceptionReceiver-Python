@@ -26,6 +26,7 @@ Resources:
       Runtime: python3.12
       Architectures:
       - x86_64
+      AutoPublishAlias: dev
       Layers:
         - arn:aws:lambda:sa-east-1:717058203464:layer:CommonLayer:1
       Policies:
